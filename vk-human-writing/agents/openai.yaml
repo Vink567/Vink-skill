@@ -1,0 +1,7 @@
+interface:
+  display_name: "VK Human Writing"
+  short_description: "写出有场景、有判断、排版清楚的 Markdown 中文文章"
+  default_prompt: "Use $vk-human-writing to turn my materials into a concrete, readable Chinese article in Markdown."
+
+policy:
+  allow_implicit_invocation: true

@@ -8,6 +8,12 @@ Vink Skills 是一个持续维护的个人 Codex Skill 集合，主要用于内�
 
 ## Skill 目录
 
+### 内容写作
+
+| Skill | 说明 |
+| --- | --- |
+| [`vk-human-writing`](./vk-human-writing/) | 将主题、笔记、资料、真实经历或草稿写成或改写为有具体作者、真实处境、细节支撑和明确判断的中文长文；支持 AI 写作痕迹诊断与可发布的 GFM Markdown 排版，并明确禁止编造经历、数据、对话和结果。 |
+
 ### 图像与视觉创作
 
 | Skill | 说明 |
@@ -19,7 +25,7 @@ Vink Skills 是一个持续维护的个人 Codex Skill 集合，主要用于内�
 在 Codex 中使用 Skill 名称显式调用：
 
 ```text
-$vk-illustration
+$vk-human-writing
 ```
 
 也可以直接描述任务；当请求与 Skill 的适用范围匹配时，Codex 会自动选择对应 Skill。

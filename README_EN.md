@@ -8,6 +8,12 @@ Each Skill lives in its own `vk-*` subfolder. Select a Skill name to view its co
 
 ## Skill Catalog
 
+### Writing & Editing
+
+| Skill | Description |
+| --- | --- |
+| [`vk-human-writing`](./vk-human-writing/) | Writes or rewrites Chinese long-form content from topics, notes, source material, real experiences, or drafts with a concrete author, grounded context, supporting detail, and clear judgment. Also diagnoses AI-writing signals and produces publication-ready GFM Markdown without inventing experiences, data, dialogue, or outcomes. |
+
 ### Illustration & Visual Communication
 
 | Skill | Description |
@@ -19,7 +25,7 @@ Each Skill lives in its own `vk-*` subfolder. Select a Skill name to view its co
 Invoke a Skill explicitly by name in Codex:
 
 ```text
-$vk-illustration
+$vk-human-writing
 ```
 
 You can also describe the task directly. Codex may select the matching Skill automatically when the request fits its scope.
