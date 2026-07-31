@@ -20,6 +20,12 @@ Vink Skills 是一个持续维护的个人 Codex Skill 集合，主要用于内�
 | --- | --- |
 | [`vk-illustration`](./vk-illustration/) | 为中文文章、X/Twitter 长文、博客、知识库和技术说明设计或生成多彩白色小幽灵手绘配图、知识图解与首图；支持配图规划、shot list、流程图、观点隐喻、角色一致性和成图检查。 |
 
+### 系统迁移与自动化
+
+| Skill | 说明 |
+| --- | --- |
+| [`vk-memory-move`](./vk-memory-move/) | 在 Windows 与 macOS 之间安全清点、导出、迁移、恢复、验证或回滚 Codex 个性化配置；覆盖规则、经审阅的 Markdown 记忆、个人 Skill、旧提示词、可移植偏好及插件、MCP、自动化重装意图，并明确排除凭据、会话、数据库、缓存与机器二进制。 |
+
 ## 使用方式
 
 在 Codex 中使用 Skill 名称显式调用：

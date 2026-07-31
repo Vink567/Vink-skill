@@ -46,6 +46,11 @@ Use this repository exclusively to create, maintain, validate, and version Vink'
 - Add a new category only when needed, and place each Skill in the single category that best represents its primary function.
 - Verify every README Skill link before delivery, commit, or push.
 
+## GitHub pull requests
+
+- Write every GitHub pull request title and body in Chinese.
+- Keep code identifiers, file paths, command names, branch names, and other technical literals unchanged when translating would reduce accuracy.
+
 ## Repository safety
 
 - Never commit secrets, tokens, credentials, `.env` files, caches, virtual environments, generated build output, or dependency directories.
