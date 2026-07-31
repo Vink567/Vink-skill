@@ -20,6 +20,12 @@ Each Skill lives in its own `vk-*` subfolder. Select a Skill name to view its co
 | --- | --- |
 | [`vk-illustration`](./vk-illustration/) | Plans or generates colorful, hand-drawn white-ghost illustrations, knowledge diagrams, and hero images for Chinese articles, X/Twitter long-form posts, blogs, knowledge bases, and technical explainers. Supports shot lists, process diagrams, visual metaphors, character consistency, and output QA. |
 
+### System Migration & Automation
+
+| Skill | Description |
+| --- | --- |
+| [`vk-memory-move`](./vk-memory-move/) | Safely inventories, exports, transfers, restores, verifies, or rolls back portable Codex personalization across Windows and macOS, including rules, reviewed Markdown memories, personal Skills, legacy prompts, portable preferences, and plugin, MCP, or automation reinstall intent while excluding credentials, sessions, databases, caches, and machine binaries. |
+
 ## Usage
 
 Invoke a Skill explicitly by name in Codex:

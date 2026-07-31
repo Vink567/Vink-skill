@@ -1,0 +1,4 @@
+interface:
+  display_name: "vk Memory Move"
+  short_description: "Move Codex personalization between computers"
+  default_prompt: "Use $vk-memory-move to safely package this computer or restore the attached Codex personalization bundle automatically."
