@@ -12,7 +12,7 @@ Vink Skills 是一个持续维护的个人 Codex Skill 集合，主要用于内�
 
 | Skill | 说明 |
 | --- | --- |
-| [`vk-human-writing`](./vk-human-writing/) | 将主题、笔记、资料、真实经历或草稿写成或改写为有具体作者、真实处境、细节支撑和明确判断的中文长文；支持 AI 写作痕迹诊断与可发布的 GFM Markdown 排版，并明确禁止编造经历、数据、对话和结果。 |
+| [`vk-human-writing`](./vk-human-writing/) | 新写作与深度改写先补充真实素材、确认作者思考稿，再生成正文并静默完成去 AI 化审稿；支持本地自定义声音卡，公开仓库不包含任何个人声音卡。 |
 
 ### 图像与视觉创作
 
@@ -36,6 +36,26 @@ $vk-human-writing
 
 也可以直接描述任务；当请求与 Skill 的适用范围匹配时，Codex 会自动选择对应 Skill。
 
+## 自定义自己的声音卡
+
+公开仓库只提供声音卡制作方法，不内置 Vink 或其他人的个人声音卡。每位用户可以在本地创建自己的卡：
+
+1. 准备 3 至 5 段未经润色的聊天、笔记或口述转写，再补充几篇自己写的正式文章。不要放入职业、收入、所在地、联系方式、账号、家庭和未公开经历等隐私。
+2. 阅读 [`voice-card.md`](./vk-human-writing/references/voice-card.md) 中的访谈维度和模板，或者直接让 Codex 根据材料提炼。
+3. 将最终声音卡保存到已安装 Skill 的 `references/active-voice-card.md`。常见位置是 `$CODEX_HOME/skills/vk-human-writing/references/active-voice-card.md`；未设置 `CODEX_HOME` 时通常位于 `~/.codex/skills/vk-human-writing/references/active-voice-card.md`。
+4. 新写作没有稳定原作者声音时，Skill 会自动读取这张本地卡；已有草稿有清楚声音时仍然优先保留原作者。
+
+可以直接使用下面这段提示词：
+
+```text
+使用 $vk-human-writing，根据我提供的聊天、笔记和文章样本制作作者声音卡。
+先分析公开文章与日常对话是否存在不同状态；素材不足时再向我询问 30 至 50 个具体问题。
+只提炼可观察的表达习惯，不记录职业、收入、所在地、联系方式、账号、家庭和未公开经历。
+按照 references/voice-card.md 的模板整理，并保存为已安装 vk-human-writing Skill 目录下的 references/active-voice-card.md。
+```
+
+`active-voice-card.md` 和 `vink-voice-card.md` 已被仓库 `.gitignore` 排除。公开分享 Skill 时只提交通用方法，不要提交自己的声音卡。
+
 ## 仓库约定
 
 - 所有 Skill 的正式名称和目录名统一使用 `vk-` 前缀。
@@ -44,6 +64,7 @@ $vk-human-writing
 - 目录名必须与 `SKILL.md` frontmatter 中的 `name` 完全一致。
 - README 只收录仓库中已经完成并通过验证的 Skill。
 - 每次新增或更新 Skill 并准备上传时，必须同步更新中文和英文 README。
+- 个人声音卡只保存在本地，不提交到公开仓库。
 
 ## 目录结构
 
