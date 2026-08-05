@@ -12,6 +12,12 @@ Vink Skills is the directory for Vink's public Codex Skills. It primarily keeps 
 | --- | --- |
 | [`vk-human-writing`](https://github.com/Vink567/human-writing) | Reconstructs why the author wants to write, what they experienced, and how their judgment changed before drafting natural Chinese prose. Supports voice reproduction, deep rewrites, and de-AI review. The full source, installation guide, and voice-card method live in the standalone repository. |
 
+### Video Production
+
+| Skill | Description |
+| --- | --- |
+| [`vk-video-blueprint`](https://github.com/Vink567/video-blueprint) | Turns a topic, audience, platform, and duration into a complete video production blueprint with a structured script, natural narration, storyboard, asset checklist, editing guidance, and a Remotion-ready JSON draft. |
+
 ### Illustration & Visual Communication
 
 | Skill | Description |

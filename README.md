@@ -12,6 +12,12 @@ Vink Skills 是 Vink 公开 Codex Skills 的中转目录。这里主要保留每
 | --- | --- |
 | [`vk-human-writing`](https://github.com/Vink567/human-writing) | 先还原作者为什么想写、经历了什么和判断如何变化，再生成自然中文文章；支持作者声音复现、深度改写与去 AI 化审稿。完整源码、安装说明和声音卡制作方法位于独立仓库。 |
 
+### 视频创作
+
+| Skill | 说明 |
+| --- | --- |
+| [`vk-video-blueprint`](https://github.com/Vink567/video-blueprint) | 根据主题、目标受众、平台和时长生成完整视频制作蓝图，包含结构化脚本、自然口播、分镜、素材清单、剪辑建议和 Remotion JSON 草案。 |
+
 ### 图像与视觉创作
 
 | Skill | 说明 |
