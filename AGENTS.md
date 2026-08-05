@@ -1,34 +1,23 @@
-# Vink Skills Repository Instructions
+# Vink Skills Directory Instructions
 
 ## Repository purpose
 
-Use this repository exclusively to create, maintain, validate, and version Vink's personal Codex Skills.
+Use this repository as the public directory for Vink's Codex Skills. Keep concise descriptions and destination links here; maintain each migrated or newly published Skill in its own standalone repository.
 
-## Naming rules
+## Standalone Skill repositories
 
-- Prefix every Skill name with `vk-`.
-- Use lowercase letters, digits, and hyphens only.
+- Prefix every Skill name with `vk-` and use lowercase letters, digits, and hyphens only.
 - Keep the full Skill name under 64 characters.
-- Make the Skill folder name exactly match the `name` field in `SKILL.md`.
-- Example: `vk-human-writing`.
-
-## Directory isolation
-
-- Store every Skill in its own direct child folder under the repository root.
-- Name that child folder after the Skill, for example `./vk-human-writing/`.
-- Keep all files that belong to a Skill inside its own folder, including `SKILL.md`, `agents`, `scripts`, `references`, and `assets`.
-- Never mix files from different Skills in one folder or share a resource directory between Skills.
-- Reserve the repository root for repository-wide files such as `AGENTS.md`, `README.md`, and `.gitignore`; never place an individual Skill's `SKILL.md` at the root.
-
-## Creation rules
-
 - Follow the installed `skill-creator` instructions when creating or updating a Skill.
-- Initialize new Skills with the official `init_skill.py` scaffolding script and pass the repository root as `--path`, so the script creates one dedicated child folder.
-- Keep `SKILL.md` concise and use imperative instructions.
-- Limit YAML frontmatter to `name` and `description`.
-- Add `agents/openai.yaml` and keep its UI metadata aligned with `SKILL.md`.
-- Create `scripts`, `references`, and `assets` only when the Skill actually needs them.
-- Validate every completed Skill with `quick_validate.py` before delivery.
+- Keep the standalone repository directly installable as a Skill: place `SKILL.md` at its root, limit frontmatter to `name` and `description`, and include aligned `agents/openai.yaml` metadata.
+- Validate every completed Skill with `quick_validate.py` before publishing or updating its catalog entry.
+- Do not copy a standalone Skill's source, references, assets, or personal voice cards into this directory repository.
+
+## Migration rule
+
+- Existing bundled Skill folders are temporary legacy entries. Keep them unchanged until an explicit standalone destination repository exists.
+- Once a Skill has been published and verified in its standalone repository, remove its bundled folder from this repository in the same change that updates the catalog link.
+- Do not create new bundled Skill folders in this repository.
 
 ## Invocation convention
 
@@ -38,13 +27,11 @@ Use this repository exclusively to create, maintain, validate, and version Vink'
 ## README catalog maintenance
 
 - Use `README.md` as the Chinese catalog and `README_EN.md` as the matching English catalog.
-- Organize Skills by functional category, following a heading with a two-column `Skill` and description table.
-- Link every Skill name to its direct child folder and summarize its actual function in one concise entry based on its validated `SKILL.md`.
+- Organize Skills by functional category with a two-column `Skill` and description table.
+- Link migrated Skills to their standalone GitHub repositories. Link a legacy bundled Skill to its current local folder only until a verified standalone destination exists.
 - Keep the Skill set, category structure, links, and meaning aligned across both language versions.
-- List only completed, validated Skills that exist in this repository; never advertise unfinished or external-only Skills.
-- Whenever a Skill is created or materially updated, update both README files in the same change before committing or pushing it.
-- Add a new category only when needed, and place each Skill in the single category that best represents its primary function.
-- Verify every README Skill link before delivery, commit, or push.
+- Summarize each Skill's actual validated function in one concise entry. Do not copy installation guides, personal configuration, or full Skill documentation into the catalog.
+- Verify every external destination and local link before delivery, commit, or push.
 
 ## GitHub pull requests
 
@@ -53,5 +40,5 @@ Use this repository exclusively to create, maintain, validate, and version Vink'
 
 ## Repository safety
 
-- Never commit secrets, tokens, credentials, `.env` files, caches, virtual environments, generated build output, or dependency directories.
+- Never commit secrets, tokens, credentials, `.env` files, personal voice cards, caches, virtual environments, generated build output, or dependency directories.
 - Review `git status` and ignored files before every commit or push.
