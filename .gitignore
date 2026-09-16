@@ -5,6 +5,10 @@
 *.pem
 *.key
 
+# Local author voice cards
+/vk-human-writing/references/active-voice-card.md
+/vk-human-writing/references/vink-voice-card.md
+
 # Dependencies and virtual environments
 node_modules/
 .venv/

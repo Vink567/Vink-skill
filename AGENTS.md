@@ -38,6 +38,11 @@ Use this repository as the public directory for Vink's Codex Skills. Keep concis
 - Write every GitHub pull request title and body in Chinese.
 - Keep code identifiers, file paths, command names, branch names, and other technical literals unchanged when translating would reduce accuracy.
 
+## GitHub pull requests
+
+- Write every GitHub pull request title and body in Chinese.
+- Keep code identifiers, file paths, command names, branch names, and other technical literals unchanged when translating would reduce accuracy.
+
 ## Repository safety
 
 - Never commit secrets, tokens, credentials, `.env` files, personal voice cards, caches, virtual environments, generated build output, or dependency directories.

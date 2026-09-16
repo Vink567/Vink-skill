@@ -1,4 +1,4 @@
 interface:
   display_name: "vk-illustration"
-  short_description: "为中文内容生成多彩手绘、表情丰富的小幽灵正文配图与知识首图"
-  default_prompt: "Use $vk-illustration to 为这篇中文文章设计并生成一组多彩、表情贴合内容的小幽灵配图。"
+  short_description: "为中文内容生成多彩手绘、表情丰富的小V正文配图与知识首图"
+  default_prompt: "Use $vk-illustration to 为这篇中文文章设计并生成一组多彩、表情贴合内容的小V配图。"

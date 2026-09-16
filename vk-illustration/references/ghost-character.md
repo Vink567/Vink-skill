@@ -1,4 +1,4 @@
-# 白色小幽灵角色系统
+# 小V角色系统
 
 ## 稳定身份
 
@@ -12,13 +12,13 @@
 
 轮廓可以是黑色、深海军蓝或暖深灰，线条可中等或略粗，不强制每张都用同一种粗细。腮红、眉毛、眼泪、汗滴和配饰都是情绪变量，不是固定身份特征。
 
-把 `../assets/ghost-character-reference.png` 作为身份与表情范围参考，不复制 3×6 表情贴纸网格。正文图默认一个角色；对比、协作或连续状态确有需要时，可出现 2-4 个保持同一身份的小幽灵。
+把 `../assets/小V-IP人物设定-v1.1.png` 作为身份与表情范围参考，不复制 3×6 表情贴纸网格。正文图默认一个角色；对比、协作或连续状态确有需要时，可出现 2-4 个保持同一身份的小V。
 
 ## 提示词锚点
 
-每次生图都重复稳定轮廓，不只写“同一个小幽灵”：
+每次生图都重复稳定轮廓，不只写“同一个小V”：
 
-> One small opaque white marshmallow-like ghost with a rounded dome fused into a squat pear-shaped body, a scalloped lower hem with three or four soft rounded lobes, a clear slightly uneven hand-drawn outline in black, deep navy, or warm charcoal, two small expressive eyes, a tiny expressive mouth, two short flexible nub arms, and no visible legs. Keep the silhouette consistent while changing eyes, brows, mouth, blush, tears, action marks, pose, and accessories to match the emotion.
+> One small opaque white marshmallow-like Xiao V with a rounded dome fused into a squat pear-shaped body, a scalloped lower hem with three or four soft rounded lobes, a clear slightly uneven hand-drawn outline in black, deep navy, or warm charcoal, two small expressive eyes, a tiny expressive mouth, two short flexible nub arms, and no visible legs. Keep the silhouette consistent while changing eyes, brows, mouth, blush, tears, action marks, pose, and accessories to match the emotion.
 
 ## 先选情绪，再画五官
 
@@ -33,7 +33,7 @@
 - 难过或哭泣：闭眼或低垂眼，1-2 条蓝色泪线；腮红可弱化或消失。
 - 生气或抓狂：短眉、紧嘴、身体挤压，可配怒气符号，不加恐怖元素。
 - 紧张或担心：小汗滴、双手贴近身体、身体轻轻后缩。
-- 疲惫或无语：半闭眼、平嘴、身体塌软，可配小黑眼圈或叹气线。
+- 疲惫或无语：半闭眼、平嘴、身体塌软，可配小V眼圈或叹气线。
 - 坚定或用力：眉眼收紧、身体前倾，双手真正推动、拉动或修补。
 - 得意或完成：闭眼微笑、挺起身体，可配一个小星光或勾号。
 

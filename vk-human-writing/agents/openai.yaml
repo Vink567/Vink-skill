@@ -1,0 +1,7 @@
+interface:
+  display_name: "VK Human Writing"
+  short_description: "先确认作者思考稿，再用自定义声音写自然中文文章"
+  default_prompt: "Use $vk-human-writing to turn my material into an author thought draft for confirmation, then write and de-AI-review a natural Chinese article using my local active voice card when available."
+
+policy:
+  allow_implicit_invocation: true

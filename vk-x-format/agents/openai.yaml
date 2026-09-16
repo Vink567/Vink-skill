@@ -1,0 +1,4 @@
+interface:
+  display_name: "VK X 格式转换与发布检查"
+  short_description: "按 A–F 场景选择 X 正文转换、Article 外层推文或发布检查"
+  default_prompt: "使用 $vk-x-format，先展示 A–F 场景导航，让我选择需要的处理流程。"
